@@ -16,7 +16,7 @@ _OpenAI-compatible provider extension for [pi](https://github.com/earendil-works
 
 ## Features
 
-- **4+ AI Models** — `z-ai/glm-5.3-flash` (the documented offer), `z-ai/glm-5.3`, and `deepseek/deepseek-v4-flash`, synced live from Pareto's public `GET /v1/models`
+- **5+ AI Models** — `z-ai/glm-5.3-flash` (the documented offer), `z-ai/glm-5.3`, and `deepseek/deepseek-v4-flash`, synced live from Pareto's public `GET /v1/models`
 - **Endpoint-verified thinking ladder** — `/thinking` levels map one-to-one to `reasoning_effort` (`off → none`, `minimal → minimal`, `low → low`, `medium → medium`, `high → high`, `max → max`); `xhigh` is hidden because the API returns HTTP 500 for it
 - **Image input** — verified against the live endpoint (1×1 PNG round-trip), so image attachments work on `z-ai/glm-5.3-flash`
 - **Published token pricing** — $0.03/M input, $0.10/M output, $0.006/M cached input for GLM-5.3 Flash ([pricing](https://docs.paretoinference.com/pricing))
@@ -29,6 +29,7 @@ _OpenAI-compatible provider extension for [pi](https://github.com/earendil-works
 | Model | Type | Context | Max Tokens | Input Cost | Output Cost |
 |-------|------|---------|------------|------------|-------------|
 | DeepSeek V4.1 Flash | Text | 131K | 131K | — | — |
+| Ergo 1.0 | Text | 131K | 131K | — | — |
 | GLM 5.3 Flash | Text + Image | 131K | 131K | $0.03 | $0.10 |
 | Kimi K3.1 Pro | Text | 131K | 131K | — | — |
 | Mimo V2.6 Flash | Text | 131K | 131K | — | — |
