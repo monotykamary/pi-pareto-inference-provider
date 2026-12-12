@@ -1,6 +1,6 @@
 {
   "name": "pi-pareto-inference-provider",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "description": "Pareto Inference provider extension for pi - GLM-5.3 Flash, GLM-5.3, and DeepSeek V4 Flash through Pareto's OpenAI-compatible API",
   "type": "module",
   "main": "index.ts",
@@ -44,7 +44,7 @@
     "brace-expansion": "5.0.12"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "1.9.1",
+    "@earendil-works/pi-coding-agent": "1.10.0",
     "@types/node": "^24.10.1",
     "typescript": "6.0.3",
     "vitest": "4.1.7"
